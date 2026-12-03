@@ -22,9 +22,15 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 load_dotenv()
 
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
+GROQ_API_KEY = (
+    os.getenv("GROQ_API_KEY")
+    or st.secrets.get("GROQ_API_KEY")
+)
 
+TAVILY_API_KEY = (
+    os.getenv("TAVILY_API_KEY")
+    or st.secrets.get("TAVILY_API_KEY")
+)
 MODEL = "openai/gpt-oss-20b"
 DB_NAME = "step30_agentic_ai.db"
 
