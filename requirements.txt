@@ -1,0 +1,7 @@
+streamlit
+groq
+python-dotenv
+requests
+pypdf
+scikit-learn
+numpy
